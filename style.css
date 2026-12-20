@@ -278,5 +278,5 @@ h1{font-weight:800}
 .dm-in{color:#8e8e8e;font-size:11px}
 .dev .slabel{z-index:3}
 @media(max-width:980px){.hero-art.devices{min-height:0}}
-@media(max-width:720px){.iphone{--w:190px}.hero-art.devices{gap:12px}.dev.d1{transform:rotate(-2deg)}.dev.d2{transform:rotate(2deg);margin-top:50px}.hero-art.devices{padding-bottom:0}.dev .slabel{font-size:11.5px}}
+@media(max-width:720px){.iphone{--w:190px}.hd-ic{display:none}.hero-art.devices{gap:12px}.dev.d1{transform:rotate(-2deg)}.dev.d2{transform:rotate(2deg);margin-top:50px}.hero-art.devices{padding-bottom:0}.dev .slabel{font-size:11.5px}}
 @media(max-width:420px){.iphone{--w:158px}.hero-art.devices{gap:6px}}
