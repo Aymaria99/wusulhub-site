@@ -239,8 +239,8 @@ h1{font-weight:800}
  radial-gradient(120% 80% at 70% 20%,rgba(242,194,48,.35),transparent 60%),
  radial-gradient(90% 70% at 20% 90%,rgba(255,255,255,.12),transparent 60%),
  linear-gradient(170deg,#3b3124 0%,#1a1611 55%,#0c0b09 100%)}
-.reel-ui{position:absolute;inset:auto 12px 30px 12px;display:flex;flex-direction:column;gap:8px;align-items:center}
-.reel-who{position:absolute;top:-118px;right:0;display:flex;gap:6px;align-items:center;font-size:11px}
+.reel-ui{position:absolute;inset:42px 12px 30px 12px;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:flex-end}
+.reel-who{position:absolute;top:0;right:0;display:flex;gap:6px;align-items:center;font-size:11px}
 .reel-cap2{background:var(--y);color:#111;font-weight:800;font-size:12.5px;padding:5px 10px;border-radius:7px;text-align:center;line-height:1.45;font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif}
 .pav{width:28px;height:28px;border-radius:50%;flex:none;background:linear-gradient(135deg,#e9dcc0,#c9b48a)}
 .pav.p1{background:linear-gradient(135deg,#f3c7b7,#c98d77)}.pav.p2{background:linear-gradient(135deg,#b9c7d8,#7e93ad)}.pav.p3{background:linear-gradient(135deg,#d8c4e6,#a387bd)}.pav.p4{width:24px;height:24px}
@@ -248,13 +248,13 @@ h1{font-weight:800}
 .sheet{position:absolute;left:0;right:0;bottom:0;height:57%;background:#fff;color:#000;border-radius:16px 16px 0 0;padding:6px 0 0;display:flex;flex-direction:column}
 .grab{width:34px;height:4px;border-radius:3px;background:#d0d0d0;margin:2px auto 8px}
 .sheet-h{text-align:center;font-weight:700;font-size:12px;padding-bottom:8px;border-bottom:1px solid #efefef}
-.c-row{display:flex;gap:9px;align-items:flex-start;padding:9px 12px 4px}
+.c-row{display:flex;gap:9px;align-items:flex-start;padding:7px 12px 3px}
 .c-body{flex:1;min-width:0}
 .c-meta{font-size:10.5px;color:#737373}.c-meta b{color:#000;font-weight:600;margin-inline-end:4px}
 .c-txt{font-size:11.5px;margin-top:1px}
 .c-act{font-size:10px;color:#737373;margin-top:3px;font-weight:600}
 .ico{width:13px;height:13px;fill:none;stroke:#737373;stroke-width:1.8;margin-top:8px;flex:none}
-.c-input{margin-top:auto;border-top:1px solid #efefef;padding:6px 10px 14px}
+.c-input{margin-top:auto;border-top:1px solid #efefef;padding:5px 10px 12px}
 .emojis{display:flex;justify-content:space-between;font-size:14px;padding:2px 2px 6px;direction:ltr}
 .c-field{display:flex;gap:8px;align-items:center;border:1px solid #dbdbdb;border-radius:20px;padding:5px 8px;color:#8e8e8e;font-size:11px}
 /* DM */
