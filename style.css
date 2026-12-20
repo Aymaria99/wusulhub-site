@@ -213,8 +213,8 @@ h1{font-weight:800}
 .hero-art.devices{display:flex;justify-content:center;align-items:flex-start;gap:0;padding:10px 0 20px;min-height:600px}
 .hero-art.devices::before{display:none}
 .dev{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;position:relative}
-.dev.d1{z-index:1;transform:translateX(-18px) rotate(-2deg)}
-.dev.d2{z-index:2;margin-top:64px;transform:translateX(18px) rotate(2deg)}
+.dev.d1{z-index:1;transform:translateX(8px) rotate(-2deg)}
+.dev.d2{z-index:2;margin-top:64px;transform:translateX(-8px) rotate(2deg)}
 .iphone{--w:236px;position:relative;width:var(--w);aspect-ratio:393/852;border-radius:calc(var(--w)*.165);
  background:linear-gradient(145deg,#4a4a4f,#1d1d20 35%,#3a3a3e 60%,#18181a);padding:calc(var(--w)*.03);
  box-shadow:0 0 0 1px #0b0b0c inset,0 40px 70px -30px rgba(0,0,0,.55),0 18px 30px -18px rgba(0,0,0,.35)}
@@ -239,13 +239,13 @@ h1{font-weight:800}
  radial-gradient(120% 80% at 70% 20%,rgba(242,194,48,.35),transparent 60%),
  radial-gradient(90% 70% at 20% 90%,rgba(255,255,255,.12),transparent 60%),
  linear-gradient(170deg,#3b3124 0%,#1a1611 55%,#0c0b09 100%)}
-.reel-ui{position:absolute;inset:auto 12px 18px 12px;display:flex;flex-direction:column;gap:8px;align-items:center}
+.reel-ui{position:absolute;inset:auto 12px 30px 12px;display:flex;flex-direction:column;gap:8px;align-items:center}
 .reel-who{position:absolute;top:-118px;right:0;display:flex;gap:6px;align-items:center;font-size:11px}
 .reel-cap2{background:var(--y);color:#111;font-weight:800;font-size:12.5px;padding:5px 10px;border-radius:7px;text-align:center;line-height:1.45;font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif}
 .pav{width:28px;height:28px;border-radius:50%;flex:none;background:linear-gradient(135deg,#e9dcc0,#c9b48a)}
 .pav.p1{background:linear-gradient(135deg,#f3c7b7,#c98d77)}.pav.p2{background:linear-gradient(135deg,#b9c7d8,#7e93ad)}.pav.p3{background:linear-gradient(135deg,#d8c4e6,#a387bd)}.pav.p4{width:24px;height:24px}
 .reel-who .pav{width:24px;height:24px;background:#F2C230;box-shadow:0 0 0 1.5px #fff}
-.sheet{position:absolute;left:0;right:0;bottom:0;height:62%;background:#fff;color:#000;border-radius:16px 16px 0 0;padding:6px 0 0;display:flex;flex-direction:column}
+.sheet{position:absolute;left:0;right:0;bottom:0;height:57%;background:#fff;color:#000;border-radius:16px 16px 0 0;padding:6px 0 0;display:flex;flex-direction:column}
 .grab{width:34px;height:4px;border-radius:3px;background:#d0d0d0;margin:2px auto 8px}
 .sheet-h{text-align:center;font-weight:700;font-size:12px;padding-bottom:8px;border-bottom:1px solid #efefef}
 .c-row{display:flex;gap:9px;align-items:flex-start;padding:9px 12px 4px}
@@ -261,7 +261,7 @@ h1{font-weight:800}
 .dm-head{position:absolute;top:34px;left:0;right:0;height:48px;display:flex;align-items:center;gap:8px;padding:0 12px;border-bottom:1px solid #efefef;background:#fff}
 .back{width:9px;height:9px;border-top:2px solid #000;border-right:2px solid #000;transform:rotate(45deg);margin-inline-end:4px}
 .pav.big{width:30px;height:30px;background:#F2C230}
-.dm-name{display:flex;flex-direction:column;line-height:1.2;flex:1}.dm-name b{font-size:12px}.dm-name span{font-size:10px;color:#737373}
+.dm-name{display:flex;flex-direction:column;line-height:1.2;flex:1;white-space:nowrap;min-width:0}.dm-name b{font-size:12px}.dm-name span{font-size:10px;color:#737373}
 .hd-ic{width:18px;height:14px;border:1.8px solid #000;border-radius:4px;margin-inline-start:6px}
 .hd-ic.tel{width:14px;height:14px;border-radius:50% 50% 50% 0;transform:rotate(-45deg) scale(.85)}
 .dm-body{position:absolute;top:82px;left:0;right:0;bottom:58px;padding:14px 12px;display:flex;flex-direction:column;gap:6px;justify-content:flex-end}
@@ -278,5 +278,5 @@ h1{font-weight:800}
 .dm-in{color:#8e8e8e;font-size:11px}
 .dev .slabel{z-index:3}
 @media(max-width:980px){.hero-art.devices{min-height:0}}
-@media(max-width:720px){.iphone{--w:190px}.dev.d1{transform:translateX(-8px) rotate(-2deg)}.dev.d2{transform:translateX(8px) rotate(2deg);margin-top:50px}.hero-art.devices{padding-bottom:0}.dev .slabel{font-size:11.5px}}
+@media(max-width:720px){.iphone{--w:190px}.dev.d1{transform:translateX(4px) rotate(-2deg)}.dev.d2{transform:translateX(-4px) rotate(2deg);margin-top:50px}.hero-art.devices{padding-bottom:0}.dev .slabel{font-size:11.5px}}
 @media(max-width:420px){.iphone{--w:160px}}
